@@ -39,6 +39,11 @@
       WRP: { checkBoxPref: D.prf.wrap },
       WSE: { checkBoxPref: D.prf.wse },
       DBG: { checkBoxPref: D.prf.dbg },
+      // Checked while the pane is open. No preference holds that; src/ide.js rebuilds the
+      // menu when it changes.
+      GST: {
+        checkBoxPref: () => !!(D.ide && D.ide.gettingStartedOpen && D.ide.gettingStartedOpen()),
+      },
       POE: { checkBoxPref: D.prf.pauseOnError },
     };
     const stk = [{ ind: -1, items: [] }];
