@@ -1,0 +1,30 @@
+#gst {
+	background: @DBG_BG;
+	color: @THEME_WIN_FG;
+	font-family: @SANS_SERIF_FONT;
+	a {
+		color: @GL_ACT_TAB_FG;
+	}
+	kbd {
+		border-color: @HR_TOP;
+	}
+	.gst_expr {
+		background: @DLG_BOTTOM_BG;
+		border-color: @HR_TOP;
+		color: @THEME_WIN_FG;
+		&:hover {
+			border-color: @THEME_PRIMARY;
+		}
+	}
+	.gst_group span {
+		color: @LABEL_COL;
+	}
+	#gst_foot {
+		background: @DBG_BG;
+		border-color: @HR_TOP;
+	}
+	.gst_group + .gst_group {
+		border-top: 1px solid @HR_TOP;
+		padding-top: 0.6em;
+	}
+}

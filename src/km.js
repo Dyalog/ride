@@ -290,6 +290,11 @@
     DO(me) { me.trigger('editor', 'editor.action.removeCommentLine'); },
     DBG() { D.prf.dbg.toggle(); },
     WSE() { D.prf.wse.toggle(); },
+    GST() {
+      if (D.ide.floating) { D.ide.ipc.emit('GST'); return; }
+      if (D.ide.gettingStartedOpen()) D.ide.hideGettingStarted();
+      else D.ide.showGettingStarted();
+    },
     POE() { D.prf.pauseOnError.toggle(); },
     PAT() { D.send('PauseAllThreads', { pause: 1 }); },
     UAT() { D.send('PauseAllThreads', { pause: 0 }); },

@@ -34,6 +34,7 @@ The Dyalog keyboard shortcuts that are supported by the Ride are listed below; t
 | EXP* | Expand Selection | <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>Up Arrow</kbd> | Successive presses of <EXP> expand the highlighted selection Session: select the: current line entire Session log Edit: select the: current token (number, name, string, and so on) current line entire contents of window |
 | FD* | Forward or Redo | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Enter</kbd> | Session : Show next line in input history Edit : Reapply last change Trace : Skip current line |
 | FX* | Fix the current function |  | Edit : Fixes the function without closing the Edit window |
+| GST* | Toggle Getting Started |  | Toggle display of the Getting Started pane to the left of the Session window |
 | HLP* | Help | F1 | Display the documentation for the system command, system name, control structure keyword or primitive glyph immediately to the left of the cursor |
 | HO | <kbd>Home</kbd> cursor | Linux: <kbd>Ctrl</kbd> + <kbd>Home</kbd> macOS: <kbd>⌘</kbd> + <kbd>Up Arrow</kbd> Windows: <kbd>Ctrl</kbd> + <kbd>Home</kbd> | Session : Move cursor to top left corner of Session log Edit : Move cursor to top left corner of content |
 | JBK* | Jump back | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>J<kbd> | Edit (a class or namespace): move the cursor back to where the last double-click or Edit command (`<ED>`) was issued in the current **Edit** window. Repeatable. |

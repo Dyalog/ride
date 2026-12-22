@@ -476,6 +476,73 @@
     <div id=sistack hidden></div>
   </div>
 </div>
+<div id=gst hidden><!--Getting Started, src/gst.js-->
+  <h1>Welcome to Dyalog APL</h1>
+  <p>APL is an array-oriented programming language that will change the way you think about problems
+    and data. With a powerful, concise syntax, it lets you develop shorter programs that enable you to
+    think more about the problem you're trying to solve than how to express it to a computer.</p>
+  <p>The Session, <span id=gst_where>the big blank text area</span>, is where you type APL
+    expressions and see their results. Click an expression below to put it on the input line, then press <kbd>Enter</kbd> to run it.</p>
+  <p>Type the special symbols with the language bar above. Point at a symbol there to see what it
+    does and how to type it.</p>
+  <div class=gst_group>
+    <div><button class=gst_expr>2 + 2</button><span>No points for guessing this</span></div>
+    <div><button class=gst_expr>4 2 3 + 8 5 7</button><span>Functions apply to arrays</span></div>
+  </div>
+  <div class=gst_group>
+    <div><button class=gst_expr>⍳10</button><span>Generate the first ten integers</span></div>
+    <div><button class=gst_expr>+/⍳100000</button><span>Sum the first 100&thinsp;000 integers</span></div>
+    <div><button class=gst_expr>×/⍳10</button><span>A long, slow way to write <code>!10</code></span></div>
+  </div>
+  <div class=gst_group>
+    <div><button class=gst_expr>Avg←{(+⌿⍵)÷≢⍵}</button><span>Average is the sum divided by the count</span></div>
+    <div><button class=gst_expr>Avg 1 6 3 4</button><span>… and apply it</span></div>
+  </div>
+  <div class=gst_group>
+    <div><button class=gst_expr>throws←?10000⍴6</button><span>Store 10&thinsp;000 dice throws</span></div>
+    <div><button class=gst_expr>+/1=throws</button><span>Of 10&thinsp;000 throws, how many 1s?</span></div>
+    <div><button class=gst_expr>+/(⍳6)∘.=throws</button><span>Frequency of all 6 possibilities</span></div>
+  </div>
+  <div class=gst_group>
+    <div><button class=gst_expr>'Hello, World!'</button><span>Not just about mathematics!</span></div>
+    <div><button class=gst_expr>{⍺,≢⍵}⌸'Mississippi'</button><span>See?</span></div>
+  </div>
+  <h2>Keep your work in files</h2>
+  <p>Link the workspace to a folder:</p>
+  <div class=gst_group>
+    <div><button class=gst_expr id=gst_link>]LINK.Create # &lt;path&gt;</button><span>Link a new folder; edit the path first if you like</span></div>
+  </div>
+  <p>Add what you define outside an editor to the folder yourself:</p>
+  <div class=gst_group>
+    <div><button class=gst_expr id=gst_matrix>matrix←2 3⍴⍳6</button><span>An array of two rows</span></div>
+    <div><button class=gst_expr>Turn←{⌽⍉⍵}</button><span>A function to turn it</span></div>
+    <div><button class=gst_expr>Turn matrix</button><span>Test it</span></div>
+    <div><button class=gst_expr>]LINK.Add matrix Turn</button><span>Save both</span></div>
+  </div>
+  <p>A function you write in an editor is added to the folder automatically. This opens an editor on
+    a new one:</p>
+  <div class=gst_group>
+    <div><button class=gst_expr>⎕ED'Foo'</button><span>Create/edit <code>Foo</code></span></div>
+  </div>
+  <p>Add a line such as <code>2+2</code> below its name, then press <kbd>Esc</kbd> to save it and
+    close the editor.</p>
+  <div class=gst_group>
+    <div><button class=gst_expr>Foo</button><span>Run it</span></div>
+  </div>
+  <p>To continue your work later, start by doing <code>]LINK.Create # &lt;path&gt;</code> again.</p>
+  <h2>Learn more</h2>
+  <ul>
+    <li><a href="https://www.dyalog.com/learn/dyalog-quick-start/" target=_blank>Dyalog Quick Start</a>: write your first code</li>
+    <li><a href="https://course.dyalog.com/" target=_blank>APL Course</a>: a guided introduction</li>
+    <li><a href="https://mastering.dyalog.com/" target=_blank>Mastering Dyalog APL</a>: the in-depth book</li>
+    <li><a href="https://aplcart.info/" target=_blank>APLcart</a>: look up APL expressions</li>
+    <li><a href="https://forums.dyalog.com/" target=_blank>Dyalog Forums</a>: ask questions and discuss</li>
+  </ul>
+  <div id=gst_foot>
+    <label><input type=checkbox id=gst_hide>Don't show this again</label>
+    <p>Help &gt; Getting Started brings this pane back.</p>
+  </div>
+</div>
 <!--About-->
 <div id=abt class=dlg hidden>
   <div id=abt_logo class=dlg_title>
@@ -887,6 +954,7 @@
 <script src=src/menu.js       ></script>
 <script src=src/wse.js        ></script>
 <script src=src/dbg.js        ></script>
+<script src=src/gst.js        ></script>
 <script src=src/listview.js   ></script>
 <script src=src/demo.js       ></script>
 <script src=src/ac.js         ></script>
